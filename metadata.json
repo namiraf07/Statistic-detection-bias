@@ -1,0 +1,6 @@
+{
+  "name": "SamaGuard AI",
+  "description": "Data fairness assurance, statistical sampling, and bias detection workspace aligned with MOSTI AIGE and BNM FEAT guidelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

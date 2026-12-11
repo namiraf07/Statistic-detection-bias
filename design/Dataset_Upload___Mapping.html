@@ -1,0 +1,718 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dataset Upload &amp; Mapping — SamaGuard AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87f7e8fc19f80493===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'critical': '#93000A',
+        'on-critical': '#FFFFFF',
+        'critical-container': '#FFDAD6',
+        'on-critical-container': '#690005',
+        'high': '#9A3412',
+        'on-high': '#FFFFFF',
+        'high-container': '#FFEDD5',
+        'on-high-container': '#7C2D12',
+        'medium': '#1E40AF',
+        'on-medium': '#FFFFFF',
+        'medium-container': '#DBEAFE',
+        'on-medium-container': '#1E3A8A',
+        'low': '#475569',
+        'on-low': '#FFFFFF',
+        'low-container': '#E2E8F0',
+        'on-low-container': '#1E293B',
+        'pass': '#065F46',
+        'on-pass': '#FFFFFF',
+        'pass-container': '#D1FAE5',
+        'on-pass-container': '#064E3B',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#46617C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C4E0FF',
+        'light-on-secondary-container': '#15324B',
+        'light-tertiary': '#003631',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004F48',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F3F4F5',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F9F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#87BBCE',
+        'dark-secondary': '#AEC9E8',
+        'dark-on-secondary': '#15324B',
+        'dark-secondary-container': '#2E4963',
+        'dark-on-secondary-container': '#9CB8D6',
+        'dark-tertiary': '#6BD8CB',
+        'dark-on-tertiary': '#003732',
+        'dark-tertiary-container': '#004F48',
+        'dark-on-tertiary-container': '#56C5B8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#306576',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    .glass-canvas {
+      background-color: #F3F4F5;
+      background-image:
+        radial-gradient(at 12% 10%, rgba(15, 76, 92, 0.08) 0px, transparent 48%),
+        radial-gradient(at 88% 18%, rgba(70, 97, 124, 0.09) 0px, transparent 45%),
+        radial-gradient(at 52% 88%, rgba(0, 79, 72, 0.06) 0px, transparent 52%);
+    }
+  </style>
+</head>
+<body class="glass-canvas text-light-on-background font-body antialiased selection:bg-light-primary/15">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Persistent Frosted Glass Sidebar (Shell Parity) -->
+    <aside class="w-full lg:w-64 lg:shrink-0 bg-light-surface-container-lowest/75 backdrop-blur-xl border-b lg:border-b-0 lg:border-r border-light-outline-variant/60 flex flex-col justify-between">
+      <div class="p-6 flex flex-col gap-6">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">balance</span>
+          </div>
+          <div>
+            <p class="font-headline text-title-lg text-light-on-surface leading-tight">SamaGuard AI</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Fairness Assurance</p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary navigation" class="flex flex-col gap-1">
+          <a href="#overview" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+              <span class="font-label text-label-lg">Overview</span>
+            </span>
+          </a>
+          <a href="#add-data" aria-current="page" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary shadow-sm">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">dataset</span>
+              <span class="font-label text-label-lg">1. Add Data</span>
+            </span>
+          </a>
+          <a href="#pick-sample" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">science</span>
+              <span class="font-label text-label-lg">2. Pick Sample</span>
+            </span>
+          </a>
+          <a href="#check-bias" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">analytics</span>
+              <span class="font-label text-label-lg">3. Check Bias</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-light-primary text-light-on-primary font-mono tabular-nums">
+              <span class="text-label-sm" data-design-text-token="label-sm">4</span>
+            </span>
+          </a>
+          <a href="#make-graph" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+              <span class="font-label text-label-lg">4. Make Graph</span>
+            </span>
+          </a>
+        </nav>
+
+        <!-- Privacy & Rules -->
+        <div class="pt-4 border-t border-light-outline-variant/50 flex flex-col gap-1">
+          <a href="#privacy-rules" class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+            <span class="font-label text-label-lg">Privacy &amp; Rules</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Active Persona Footer -->
+      <div class="p-4 m-4 rounded-md bg-light-surface-container-low/70 border border-light-outline-variant/50 flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-lg shrink-0">
+          HR
+        </div>
+        <div class="min-w-0">
+          <p class="font-label text-label-lg text-light-on-surface truncate">Hafiz Rahman</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant truncate">Stats Reviewer</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Sticky Frosted Top Bar -->
+      <header class="sticky top-0 z-20 min-h-16 px-4 sm:px-6 lg:px-8 py-2 bg-light-surface-container-lowest/80 backdrop-blur-xl border-b border-light-outline-variant/60 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-secondary-container/80 text-light-on-secondary-container font-label text-label-sm shrink-0">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">account_balance</span>
+            <span>Simedar Bank</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+            <span>Practice Mode</span>
+          </span>
+        </div>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <span class="hidden sm:inline-block font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+            11 Dec 2026 · 10:51 MYT
+          </span>
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications (3 unread)" class="relative inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="3 unread notifications" class="absolute top-2 right-2 inline-block w-2.5 h-2.5 rounded-full bg-light-tertiary"></span>
+          </button>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-DEFAULT bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">New Check</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-6 lg:p-8 max-w-[1440px] w-full mx-auto flex flex-col gap-6">
+
+        <!-- Page Header & DPIA Gate Banner -->
+        <section class="flex flex-col gap-4">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <div class="flex flex-wrap items-center gap-2 mb-1">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">proj_ccris_alt · Version v3</span>
+              </div>
+              <h1 class="font-headline text-display-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+                Key In or Upload Your Data
+              </h1>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty mt-1">
+                Type in your own numbers or upload a table, hide private IDs, and pick which columns to study.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 shrink-0">
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-DEFAULT bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant text-light-on-surface shadow-sm hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Check Columns</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-DEFAULT bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Save Data Version</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- DPIA Gate Banner (FR-DATA-007) -->
+          <div class="rounded-md bg-pass-container/75 backdrop-blur-md border border-pass/30 px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="flex items-start sm:items-center gap-3">
+              <span class="material-symbols-outlined text-on-pass-container text-title-lg shrink-0" aria-hidden="true">verified_user</span>
+              <p class="font-body text-body-sm text-on-pass-container text-pretty">
+                <strong>Privacy Check Passed (<span class="font-mono text-mono-sm">req_dpia_0004</span>):</strong> Private IDs (like MyKad) are hidden automatically so no student or analyst sees real personal details.
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-on-pass-container shrink-0">30-day TTL</span>
+          </div>
+        </section>
+
+        <!-- Ingestion Input (7 cols: Key-In / Upload Switcher) + Data Quality & PII Summary (5 cols) -->
+        <section class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+
+          <!-- Left: Upload File or Key-In Dataset Form -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="xl:col-span-7 rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-sm flex flex-col gap-5">
+            <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">1. Add or Import Data</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  Type rows below, upload a CSV/Excel file, or import from another platform.
+                </p>
+              </div>
+              <!-- Mode Switcher -->
+              <div class="inline-flex rounded-DEFAULT bg-light-surface-container-low/90 border border-light-outline-variant/60 p-0.5 shrink-0" role="tablist" aria-label="Ingestion mode">
+                <button id="tab-keyin" role="tab" aria-selected="true" type="button" class="px-3 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">Key-In Rows</button>
+                <button id="tab-upload" role="tab" aria-selected="false" type="button" class="px-3 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change">File Upload</button>
+                <button id="tab-import" role="tab" aria-selected="false" type="button" class="px-3 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change">Import Platform</button>
+              </div>
+            </header>
+
+            <!-- Panel A: Key-In Dataset Form (Default visible per user request) -->
+            <div id="panel-keyin" class="flex flex-col gap-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-1.5">
+                  <label for="ds-name" class="font-label text-label-lg text-light-on-surface">Dataset Name</label>
+                  <input id="ds-name" type="text" value="ccris_scored_2026Q3" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest/90 font-mono text-mono-md text-light-on-surface px-3 py-2 focus:border-light-primary focus:ring-light-primary">
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="ds-model" class="font-label text-label-lg text-light-on-surface">Linked Model Version</label>
+                  <select id="ds-model" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest/90 font-body text-body-md text-light-on-surface px-3 py-2 focus:border-light-primary focus:ring-light-primary">
+                    <option selected>AltScore v2.3.1 (mdl_altscore)</option>
+                    <option>HireRank v1.4.0 (mdl_hirev1)</option>
+                    <option>TriageX v0.9.2 (mdl_triagex)</option>
+                    <option>AidQualify v3.0.0 (mdl_aidq)</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Quick Key-In Single Record Row -->
+              <div class="rounded-md bg-light-surface-container-low/80 border border-light-outline-variant/60 p-4 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">Key-In Record Entry (Synthetic Test Row)</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">Auto-pseudonymised on save</span>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                  <div class="flex flex-col gap-1">
+                    <label for="in-ref" class="font-label text-label-sm text-light-on-surface-variant">NRIC / Ref (PII)</label>
+                    <input id="in-ref" type="text" value="900101-14-0000" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface px-2.5 py-2">
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label for="in-eth" class="font-label text-label-sm text-light-on-surface-variant">Ethnicity</label>
+                    <select id="in-eth" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-sm text-light-on-surface px-2.5 py-2">
+                      <option>Malay</option>
+                      <option>Chinese</option>
+                      <option selected>Indian</option>
+                      <option>Bumiputera Sabah/Sarawak</option>
+                    </select>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label for="in-gen" class="font-label text-label-sm text-light-on-surface-variant">Gender</label>
+                    <select id="in-gen" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-sm text-light-on-surface px-2.5 py-2">
+                      <option selected>Female</option>
+                      <option>Male</option>
+                    </select>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label for="in-score" class="font-label text-label-sm text-light-on-surface-variant">Risk Score (0–1)</label>
+                    <input id="in-score" type="number" step="0.01" min="0" max="1" value="0.46" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm tabular-nums text-light-on-surface px-2.5 py-2">
+                  </div>
+                </div>
+                <div class="flex items-center justify-between gap-3 pt-1">
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Or paste CSV/NDJSON lines below (max 5,000 preview rows in Firestore).</span>
+                  <button id="btn-add-row" type="button" class="px-3 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+                    Add Row
+                  </button>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="csv-paste" class="font-label text-label-lg text-light-on-surface">Bulk CSV / NDJSON Paste</label>
+                <textarea id="csv-paste" rows="3" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest/90 font-mono text-mono-sm text-light-on-surface px-3 py-2 focus:border-light-primary focus:ring-light-primary">applicant_ref,gender,ethnicity,age_band,postcode,approved,risk_score
+900101-14-0000,F,Indian,35-54,47500,0,0.46
+880512-10-0000,M,Chinese,35-54,50450,1,0.82</textarea>
+              </div>
+            </div>
+
+            <!-- Panel B: File Upload Dropzone (Hidden by default) -->
+            <div id="panel-upload" class="hidden flex-col gap-4">
+              <div class="rounded-lg border-2 border-dashed border-light-outline-variant bg-light-surface-container-low/60 p-8 flex flex-col items-center justify-center text-center gap-3">
+                <span class="material-symbols-outlined text-display-lg text-light-primary" aria-hidden="true">cloud_upload</span>
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface">Drop CSV, NDJSON, or XLSX here</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-1">
+                    Max 200 MB · Private IDs are hidden automatically
+                  </p>
+                </div>
+                <button type="button" class="px-4 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                  Choose File
+                </button>
+              </div>
+            </div>
+
+            <!-- Panel C: Import from Other Platform (Hidden by default) -->
+            <div id="panel-import" class="hidden flex-col gap-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button type="button" class="flex items-center gap-3 p-4 rounded-DEFAULT bg-light-surface-container-low/80 border border-light-outline-variant/60 hover:border-light-primary/50 text-left transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-pass text-title-lg shrink-0" aria-hidden="true">table_chart</span>
+                  <div class="min-w-0">
+                    <p class="font-label text-label-lg text-light-on-surface truncate">Google Sheets</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant truncate">Paste public or shared sheet link</p>
+                  </div>
+                </button>
+                <button type="button" class="flex items-center gap-3 p-4 rounded-DEFAULT bg-light-surface-container-low/80 border border-light-outline-variant/60 hover:border-light-primary/50 text-left transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">link</span>
+                  <div class="min-w-0">
+                    <p class="font-label text-label-lg text-light-on-surface truncate">Kaggle / CSV URL</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant truncate">Import open stats dataset</p>
+                  </div>
+                </button>
+                <button type="button" class="flex items-center gap-3 p-4 rounded-DEFAULT bg-light-surface-container-low/80 border border-light-outline-variant/60 hover:border-light-primary/50 text-left transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-light-secondary text-title-lg shrink-0" aria-hidden="true">description</span>
+                  <div class="min-w-0">
+                    <p class="font-label text-label-lg text-light-on-surface truncate">Excel Online</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant truncate">Connect .xlsx workbook</p>
+                  </div>
+                </button>
+                <button type="button" class="flex items-center gap-3 p-4 rounded-DEFAULT bg-light-surface-container-low/80 border border-light-outline-variant/60 hover:border-light-primary/50 text-left transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-light-tertiary text-title-lg shrink-0" aria-hidden="true">database</span>
+                  <div class="min-w-0">
+                    <p class="font-label text-label-lg text-light-on-surface truncate">BigQuery</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant truncate">Cloud table import</p>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right: Data Quality & PII Detection Summary -->
+          <div class="xl:col-span-5 flex flex-col gap-6">
+
+            <!-- Data Quality Checks (FR-DATA-006) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-sm flex flex-col gap-4">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Data Quality Checks</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">240,000 rows · 34 columns inferred in 6.4s</p>
+                </div>
+                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-pass-container text-on-pass-container font-label text-label-sm shrink-0">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                  <span>0 Blocking</span>
+                </span>
+              </header>
+
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between px-3 py-2 rounded-sm bg-light-surface-container-low/80">
+                  <span class="font-body text-body-md text-light-on-surface">Null outcome labels</span>
+                  <span class="font-mono text-mono-md text-pass tabular-nums">0 (Pass)</span>
+                </div>
+                <div class="flex items-center justify-between px-3 py-2 rounded-sm bg-high-container/50">
+                  <span class="font-body text-body-md text-light-on-surface">Duplicate applicant IDs</span>
+                  <span class="font-mono text-mono-md text-on-high-container tabular-nums">12 (Warning)</span>
+                </div>
+                <div class="flex items-center justify-between px-3 py-2 rounded-sm bg-high-container/50">
+                  <span class="font-body text-body-md text-light-on-surface">Out-of-range scores</span>
+                  <span class="font-mono text-mono-md text-on-high-container tabular-nums">3 (Warning)</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- PII Detection & Masking (FR-DATA-004) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-sm flex flex-col gap-3">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">PDPA PII Auto-Masking</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Salted hash at ingestion; unrecoverable without piiClearance</p>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">enhanced_encryption</span>
+              </header>
+              <div class="rounded-sm bg-light-surface-container-low/80 border border-light-outline-variant/50 p-3 flex flex-col gap-1.5 font-mono text-mono-sm text-light-on-surface-variant">
+                <div class="flex justify-between"><span>applicant_ref (MyKad)</span><span class="text-light-primary">Masked · SHA-256</span></div>
+                <div class="flex justify-between"><span>contact_no (+60 1x)</span><span class="text-light-primary">Masked · Excluded</span></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Schema Inference & Column Role Mapping Table (FR-DATA-002, FR-DATA-003) -->
+        <section aria-label="Column mapping table" class="flex flex-col gap-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface">2. Schema Inference &amp; Column Role Mapping</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                At least 1 Protected Attribute (A) and 1 Outcome (Y) are required to enable bias runs.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pass-container text-on-pass-container font-label text-label-sm shrink-0">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+              <span>3 Protected · 1 Outcome Mapped</span>
+            </span>
+          </div>
+
+          <!-- COMPONENT: table-selectable -->
+          <div data-component-id="table-selectable" data-component-type="table" data-component-variant="selectable" class="w-full overflow-x-auto rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 shadow-sm">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant/60 bg-light-surface-container-low/60">
+                  <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                    <span class="text-label-lg" data-design-text-token="label-lg">Column</span>
+                  </th>
+                  <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                    <span class="text-label-lg" data-design-text-token="label-lg">Type &amp; Nulls</span>
+                  </th>
+                  <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                    <span class="text-label-lg" data-design-text-token="label-lg">Sample Values</span>
+                  </th>
+                  <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                    <span class="text-label-lg" data-design-text-token="label-lg">PII Status</span>
+                  </th>
+                  <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                    <span class="text-label-lg" data-design-text-token="label-lg">Mapped Role</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant/40">
+                <tr class="hover:bg-light-surface-container-low/50 transition-colors duration-state-change">
+                  <td class="px-4 py-3 font-mono text-light-on-surface">
+                    <span class="text-mono-md" data-design-text-token="mono-md">applicant_ref</span>
+                  </td>
+                  <td class="px-4 py-3 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-sm" data-design-text-token="mono-sm">string · 0.0% null</span>
+                  </td>
+                  <td class="px-4 py-3 font-mono text-light-on-surface-variant">
+                    <span class="text-mono-sm" data-design-text-token="mono-sm">900101-14-**** (hashed)</span>
+                  </td>
+                  <td class="px-4 py-3">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-high-container text-on-high-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">lock</span>
+                      <span>PII Masked</span>
+                    </span>
+                  </td>
+                  <td class="px-4 py-3">
+                    <select aria-label="Role for applicant_ref" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-sm text-light-on-surface px-2.5 py-1.5">
+                      <option selected>Exclude (Identifier)</option>
+                      <option>Feature</option>
+                    </select>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low/50 transition-colors duration-state-change">
+                  <td class="px-4 py-3 font-mono text-light-on-surface">
+                    <span class="text-mono-md" data-design-text-token="mono-md">ethnicity</span>
+                  </td>
+                  <td class="px-4 py-3 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-sm" data-design-text-token="mono-sm">category (4) · 0.0% null</span>
+                  </td>
+                  <td class="px-4 py-3 font-mono text-light-on-surface-variant">
+                    <span class="text-mono-sm" data-design-text-token="mono-sm">Malay, Chinese, Indian</span>
+                  </td>
+                  <td class="px-4 py-3">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-medium-container text-on-medium-container font-label text-label-sm">
+                      <span>Sensitive Attr</span>
+                    </span>
+                  </td>
+                  <td class="px-4 py-3">
+                    <select aria-label="Role for ethnicity" class="rounded-DEFAULT border border-light-primary bg-light-primary/5 font-body text-body-sm text-light-on-surface px-2.5 py-1.5">
+                      <option selected>Protected Attribute (A)</option>
+                      <option>Feature</option>
+                      <option>Exclude</option>
+                    </select>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low/50 transition-colors duration-state-change">
+                  <td class="px-4 py-3 font-mono text-light-on-surface">
+                    <span class="text-mono-md" data-design-text-token="mono-md">gender</span>
+                  </td>
+                  <td class="px-4 py-3 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-sm" data-design-text-token="mono-sm">category (2) · 0.0% null</span>
+                  </td>
+                  <td class="px-4 py-3 font-mono text-light-on-surface-variant">
+                    <span class="text-mono-sm" data-design-text-token="mono-sm">F, M</span>
+                  </td>
+                  <td class="px-4 py-3">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-medium-container text-on-medium-container font-label text-label-sm">
+                      <span>Sensitive Attr</span>
+                    </span>
+                  </td>
+                  <td class="px-4 py-3">
+                    <select aria-label="Role for gender" class="rounded-DEFAULT border border-light-primary bg-light-primary/5 font-body text-body-sm text-light-on-surface px-2.5 py-1.5">
+                      <option selected>Protected Attribute (A)</option>
+                      <option>Feature</option>
+                      <option>Exclude</option>
+                    </select>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low/50 transition-colors duration-state-change">
+                  <td class="px-4 py-3 font-mono text-light-on-surface">
+                    <span class="text-mono-md" data-design-text-token="mono-md">approved</span>
+                  </td>
+                  <td class="px-4 py-3 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-sm" data-design-text-token="mono-sm">boolean · 0.0% null</span>
+                  </td>
+                  <td class="px-4 py-3 font-mono text-light-on-surface-variant">
+                    <span class="text-mono-sm" data-design-text-token="mono-sm">0, 1 (15.4% positive)</span>
+                  </td>
+                  <td class="px-4 py-3">
+                    <span class="font-body text-body-sm text-light-on-surface-variant">None</span>
+                  </td>
+                  <td class="px-4 py-3">
+                    <select aria-label="Role for approved" class="rounded-DEFAULT border border-light-primary bg-light-primary/5 font-body text-body-sm text-light-on-surface px-2.5 py-1.5">
+                      <option selected>Outcome Label (Y)</option>
+                      <option>Prediction (Ŷ)</option>
+                      <option>Exclude</option>
+                    </select>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low/50 transition-colors duration-state-change">
+                  <td class="px-4 py-3 font-mono text-light-on-surface">
+                    <span class="text-mono-md" data-design-text-token="mono-md">risk_score</span>
+                  </td>
+                  <td class="px-4 py-3 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-sm" data-design-text-token="mono-sm">float · 0.0% null</span>
+                  </td>
+                  <td class="px-4 py-3 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-sm" data-design-text-token="mono-sm">0.46, 0.82, 0.61</span>
+                  </td>
+                  <td class="px-4 py-3">
+                    <span class="font-body text-body-sm text-light-on-surface-variant">None</span>
+                  </td>
+                  <td class="px-4 py-3">
+                    <select aria-label="Role for risk_score" class="rounded-DEFAULT border border-light-primary bg-light-primary/5 font-body text-body-sm text-light-on-surface px-2.5 py-1.5">
+                      <option selected>Model Score (s)</option>
+                      <option>Feature</option>
+                      <option>Exclude</option>
+                    </select>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tabKeyin = document.getElementById('tab-keyin');
+      const tabUpload = document.getElementById('tab-upload');
+      const tabImport = document.getElementById('tab-import');
+      const panelKeyin = document.getElementById('panel-keyin');
+      const panelUpload = document.getElementById('panel-upload');
+      const panelImport = document.getElementById('panel-import');
+      const btnAddRow = document.getElementById('btn-add-row');
+      const csvPaste = document.getElementById('csv-paste');
+
+      const tabs = [
+        { key: 'keyin', btn: tabKeyin, panel: panelKeyin },
+        { key: 'upload', btn: tabUpload, panel: panelUpload },
+        { key: 'import', btn: tabImport, panel: panelImport }
+      ];
+
+      function switchTab(mode) {
+        tabs.forEach((t) => {
+          const active = t.key === mode;
+          t.panel.classList.toggle('hidden', !active);
+          t.panel.classList.toggle('flex', active);
+          t.btn.setAttribute('aria-selected', active ? 'true' : 'false');
+          t.btn.className = active
+            ? 'px-3 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change'
+            : 'px-3 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change';
+        });
+      }
+
+      tabKeyin.addEventListener('click', () => switchTab('keyin'));
+      tabUpload.addEventListener('click', () => switchTab('upload'));
+      tabImport.addEventListener('click', () => switchTab('import'));
+
+      btnAddRow.addEventListener('click', () => {
+        const ref = document.getElementById('in-ref').value || '900101-14-0000';
+        const eth = document.getElementById('in-eth').value;
+        const gen = document.getElementById('in-gen').value === 'Female' ? 'F' : 'M';
+        const score = parseFloat(document.getElementById('in-score').value || '0.50').toFixed(2);
+        const approved = parseFloat(score) >= 0.5 ? '1' : '0';
+        csvPaste.value += `\n${ref},${gen},${eth},35-54,47500,${approved},${score}`;
+      });
+    })();
+  </script>
+
+
+</body></html>

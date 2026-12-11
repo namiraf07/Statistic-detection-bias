@@ -1,0 +1,760 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sampling Parameter Configuration — SamaGuard AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87f7e8fc19f80493===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'critical': '#93000A',
+        'on-critical': '#FFFFFF',
+        'critical-container': '#FFDAD6',
+        'on-critical-container': '#690005',
+        'high': '#9A3412',
+        'on-high': '#FFFFFF',
+        'high-container': '#FFEDD5',
+        'on-high-container': '#7C2D12',
+        'medium': '#1E40AF',
+        'on-medium': '#FFFFFF',
+        'medium-container': '#DBEAFE',
+        'on-medium-container': '#1E3A8A',
+        'low': '#475569',
+        'on-low': '#FFFFFF',
+        'low-container': '#E2E8F0',
+        'on-low-container': '#1E293B',
+        'pass': '#065F46',
+        'on-pass': '#FFFFFF',
+        'pass-container': '#D1FAE5',
+        'on-pass-container': '#064E3B',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#46617C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C4E0FF',
+        'light-on-secondary-container': '#15324B',
+        'light-tertiary': '#003631',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004F48',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F3F4F5',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F9F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#87BBCE',
+        'dark-secondary': '#AEC9E8',
+        'dark-on-secondary': '#15324B',
+        'dark-secondary-container': '#2E4963',
+        'dark-on-secondary-container': '#9CB8D6',
+        'dark-tertiary': '#6BD8CB',
+        'dark-on-tertiary': '#003732',
+        'dark-tertiary-container': '#004F48',
+        'dark-on-tertiary-container': '#56C5B8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#306576',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    .glass-canvas {
+      background-color: #F3F4F5;
+      background-image:
+        radial-gradient(at 12% 10%, rgba(15, 76, 92, 0.08) 0px, transparent 48%),
+        radial-gradient(at 88% 18%, rgba(70, 97, 124, 0.09) 0px, transparent 45%),
+        radial-gradient(at 52% 88%, rgba(0, 79, 72, 0.06) 0px, transparent 52%);
+    }
+    .hatched-suppressed {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(64, 72, 75, 0.07),
+        rgba(64, 72, 75, 0.07) 4px,
+        transparent 4px,
+        transparent 8px
+      );
+    }
+  </style>
+</head>
+<body class="glass-canvas text-light-on-background font-body antialiased selection:bg-light-primary/15">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Persistent Frosted Glass Sidebar (Shell Parity) -->
+    <aside class="w-full lg:w-64 lg:shrink-0 bg-light-surface-container-lowest/75 backdrop-blur-xl border-b lg:border-b-0 lg:border-r border-light-outline-variant/60 flex flex-col justify-between">
+      <div class="p-6 flex flex-col gap-6">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">balance</span>
+          </div>
+          <div>
+            <p class="font-headline text-title-lg text-light-on-surface leading-tight">SamaGuard AI</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Fairness Assurance</p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary navigation" class="flex flex-col gap-1">
+          <a href="#overview" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+              <span class="font-label text-label-lg">Overview</span>
+            </span>
+          </a>
+          <a href="#add-data" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">dataset</span>
+              <span class="font-label text-label-lg">1. Add Data</span>
+            </span>
+          </a>
+          <a href="#pick-sample" aria-current="page" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary shadow-sm">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">science</span>
+              <span class="font-label text-label-lg">2. Pick Sample</span>
+            </span>
+          </a>
+          <a href="#check-bias" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">analytics</span>
+              <span class="font-label text-label-lg">3. Check Bias</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-light-primary text-light-on-primary font-mono tabular-nums">
+              <span class="text-label-sm" data-design-text-token="label-sm">4</span>
+            </span>
+          </a>
+          <a href="#make-graph" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+              <span class="font-label text-label-lg">4. Make Graph</span>
+            </span>
+          </a>
+        </nav>
+
+        <!-- Privacy & Rules -->
+        <div class="pt-4 border-t border-light-outline-variant/50 flex flex-col gap-1">
+          <a href="#privacy-rules" class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+            <span class="font-label text-label-lg">Privacy &amp; Rules</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Active Persona Footer -->
+      <div class="p-4 m-4 rounded-md bg-light-surface-container-low/70 border border-light-outline-variant/50 flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-lg shrink-0">
+          HR
+        </div>
+        <div class="min-w-0">
+          <p class="font-label text-label-lg text-light-on-surface truncate">Hafiz Rahman</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant truncate">Stats Reviewer</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Sticky Frosted Top Bar -->
+      <header class="sticky top-0 z-20 min-h-16 px-4 sm:px-6 lg:px-8 py-2 bg-light-surface-container-lowest/80 backdrop-blur-xl border-b border-light-outline-variant/60 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-secondary-container/80 text-light-on-secondary-container font-label text-label-sm shrink-0">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">account_balance</span>
+            <span>Simedar Bank</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+            <span>Practice Mode</span>
+          </span>
+        </div>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <span class="hidden sm:inline-block font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+            11 Dec 2026 · 10:51 MYT
+          </span>
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications (3 unread)" class="relative inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="3 unread notifications" class="absolute top-2 right-2 inline-block w-2.5 h-2.5 rounded-full bg-light-tertiary"></span>
+          </button>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-DEFAULT bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">New Check</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-6 lg:p-8 max-w-[1440px] w-full mx-auto flex flex-col gap-6">
+
+        <!-- Page Header & Dataset Context -->
+        <section class="flex flex-col gap-4">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <h1 class="font-headline text-display-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+                Build a Fair Sample
+              </h1>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty mt-1">
+                Pick how many rows to study from <span class="font-mono text-mono-md text-light-on-surface">ds_ccris_v3</span> (240,000 rows) so every group has enough data for a reliable stats test.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 shrink-0">
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-DEFAULT bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant text-light-on-surface shadow-sm hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Download Sample CSV</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-DEFAULT bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Save Sample Plan</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 4-Step Pipeline Indicator -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3" aria-label="Sample builder steps">
+            <div class="rounded-md bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-primary/40 px-4 py-3 flex items-center gap-3">
+              <span class="w-7 h-7 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm flex items-center justify-center shrink-0">1</span>
+              <div class="min-w-0">
+                <p class="font-label text-label-lg text-light-on-surface">Pick Method</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant truncate">Min-per-group · 3 groups</p>
+              </div>
+            </div>
+            <div class="rounded-md bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-primary/40 px-4 py-3 flex items-center gap-3">
+              <span class="w-7 h-7 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm flex items-center justify-center shrink-0">2</span>
+              <div class="min-w-0">
+                <p class="font-label text-label-lg text-light-on-surface">Sample Size Math</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant truncate">5% error · 80% power</p>
+              </div>
+            </div>
+            <div class="rounded-md bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 px-4 py-3 flex items-center gap-3">
+              <span class="w-7 h-7 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm flex items-center justify-center shrink-0">3</span>
+              <div class="min-w-0">
+                <p class="font-label text-label-lg text-light-on-surface">Check Group Sizes</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant truncate">Hide if fewer than 30</p>
+              </div>
+            </div>
+            <div class="rounded-md bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 px-4 py-3 flex items-center gap-3">
+              <span class="w-7 h-7 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm flex items-center justify-center shrink-0">4</span>
+              <div class="min-w-0">
+                <p class="font-label text-label-lg text-light-on-surface">Save &amp; Score</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant truncate">Quality 78 / 100</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Configuration Grid: Left 7 cols (Strategy + Power Calculator) / Right 5 cols (Reproducibility + Quality Score) -->
+        <section class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+
+          <!-- Left Column: Strategy, Protected Attributes & Power Analysis -->
+          <div class="xl:col-span-7 flex flex-col gap-6">
+
+            <!-- Step 1: Sampling Strategy & Protected Attributes -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-sm flex flex-col gap-5">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">1. Sampling Strategy &amp; Intersectional Strata</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">
+                    Select from 8 deterministic strategies and up to 3 protected attributes (max intersection depth = 3).
+                  </p>
+                </div>
+                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-pass-container text-on-pass-container font-label text-label-sm shrink-0">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                  <span>DPIA Clear</span>
+                </span>
+              </header>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-1.5">
+                  <label for="strategy-select" class="font-label text-label-lg text-light-on-surface">Sampling Strategy</label>
+                  <select id="strategy-select" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest/90 text-light-on-surface font-body text-body-md px-3 py-2.5 focus:border-light-primary focus:ring-light-primary">
+                    <option value="stratified_min_per_group" selected>Stratified — Minimum per group (Default)</option>
+                    <option value="stratified_proportional">Stratified — Proportional to population</option>
+                    <option value="stratified_equal">Stratified — Equal allocation (reweighted)</option>
+                    <option value="outcome_balanced">Outcome-balanced (group × outcome)</option>
+                    <option value="srs">Simple Random Sampling (SRS)</option>
+                    <option value="temporal_window">Temporal window (deployment era)</option>
+                    <option value="cluster">Cluster sampling (branch / region)</option>
+                    <option value="active_learning">Active-learning (uncertainty |p − 0.5|)</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="target-n" class="font-label text-label-lg text-light-on-surface">Target Total Sample (Requested N)</label>
+                  <input id="target-n" type="number" value="12000" min="500" max="240000" step="500" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest/90 text-light-on-surface font-mono text-mono-md tabular-nums px-3 py-2.5 focus:border-light-primary focus:ring-light-primary">
+                </div>
+              </div>
+
+              <!-- Protected Attributes Selection -->
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">Protected Attributes (3 of 5 selected)</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">Max depth: 3</span>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <label class="inline-flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-light-primary/10 border border-light-primary/40 text-light-on-surface cursor-pointer">
+                    <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="font-mono text-mono-sm">gender</span>
+                  </label>
+                  <label class="inline-flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-light-primary/10 border border-light-primary/40 text-light-on-surface cursor-pointer">
+                    <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="font-mono text-mono-sm">ethnicity</span>
+                  </label>
+                  <label class="inline-flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-light-primary/10 border border-light-primary/40 text-light-on-surface cursor-pointer">
+                    <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="font-mono text-mono-sm">age_band</span>
+                  </label>
+                  <label class="inline-flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-light-surface-container-low/80 border border-light-outline-variant/60 text-light-on-surface-variant cursor-pointer">
+                    <input type="checkbox" class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="font-mono text-mono-sm">state (Sabah/Sarawak check)</span>
+                  </label>
+                  <label class="inline-flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-light-surface-container-low/80 border border-light-outline-variant/60 text-light-on-surface-variant cursor-pointer">
+                    <input type="checkbox" class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="font-mono text-mono-sm">income_band (B40/M40/T20)</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- k-anonymity floor & oversampling -->
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2 border-t border-light-outline-variant/40">
+                <div class="flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between">
+                    <label for="k-floor" class="font-label text-label-lg text-light-on-surface">k-Anonymity Floor</label>
+                    <span id="k-floor-val" class="font-mono text-mono-md text-light-primary tabular-nums">n ≥ 30</span>
+                  </div>
+                  <input id="k-floor" type="range" min="10" max="100" step="5" value="30" class="w-full accent-light-primary">
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Cells below k are suppressed, never merged into &#34;Other&#34;.</p>
+                </div>
+
+                <div class="flex flex-col justify-center gap-2">
+                  <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                    <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="font-label text-label-lg text-light-on-surface">Emit inverse-probability weight column</span>
+                  </label>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Required when oversampling rare subgroups (FR-SAMP-006).</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Step 2: Power Analysis Calculator -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-sm flex flex-col gap-5">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">2. Statistical Power Analysis Calculator</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">
+                    Two-proportion comparison matching statsmodels reference within 1e-3 (FR-SAMP-001).
+                  </p>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">calculate</span>
+              </header>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="flex flex-col gap-1.5">
+                  <label for="input-alpha" class="font-label text-label-lg text-light-on-surface">Significance (α)</label>
+                  <select id="input-alpha" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest/90 font-mono text-mono-md text-light-on-surface px-3 py-2">
+                    <option value="0.01">0.01 (z = 2.576)</option>
+                    <option value="0.05" selected>0.05 (z = 1.960)</option>
+                    <option value="0.10">0.10 (z = 1.645)</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="input-power" class="font-label text-label-lg text-light-on-surface">Power (1 − β)</label>
+                  <select id="input-power" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest/90 font-mono text-mono-md text-light-on-surface px-3 py-2">
+                    <option value="0.80" selected>0.80 (z = 0.842)</option>
+                    <option value="0.85">0.85 (z = 1.036)</option>
+                    <option value="0.90">0.90 (z = 1.282)</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="input-baserate" class="font-label text-label-lg text-light-on-surface">Base Rate (p₁)</label>
+                  <input id="input-baserate" type="number" value="0.10" min="0.02" max="0.50" step="0.01" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest/90 font-mono text-mono-md tabular-nums text-light-on-surface px-3 py-2">
+                </div>
+              </div>
+
+              <!-- Working Formula & Result Banner -->
+              <div class="rounded-md bg-light-surface-container-low/90 border border-light-outline-variant/60 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Exact Formula Working (Detect DI &lt; 0.80)</span>
+                  <p id="power-formula-text" class="font-mono text-mono-sm text-light-on-surface tabular-nums">
+                    p₁ = 0.10, p₂ = 0.08, p̄ = 0.09 → n = [1.96·√(2·0.09·0.91) + 0.842·√(0.09 + 0.0736)]² / 0.02²
+                  </p>
+                </div>
+                <div class="flex flex-col items-start sm:items-end shrink-0">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Required per group</span>
+                  <span id="power-result-n" class="font-headline text-headline-lg text-light-primary tabular-nums">1,598</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Right Column: Reproducibility Metadata & Sampling Quality Score -->
+          <div class="xl:col-span-5 flex flex-col gap-6">
+
+            <!-- Sampling Quality Score -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-sm flex flex-col gap-4">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Sampling Quality Score</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Composite diagnostic for sample plan (FR-SAMP-008)</p>
+                </div>
+                <span class="font-headline text-headline-lg text-light-primary tabular-nums">78<span class="font-body text-body-md text-light-on-surface-variant">/100</span></span>
+              </header>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex flex-col gap-1">
+                  <div class="flex justify-between font-body text-body-sm">
+                    <span class="text-light-on-surface">Statistical Power (Target ≥ 0.80)</span>
+                    <span class="font-mono text-mono-sm tabular-nums text-light-on-surface">84%</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-2 rounded-full bg-light-primary" style="width: 84%;"></div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <div class="flex justify-between font-body text-body-sm">
+                    <span class="text-light-on-surface">Group Balance (Min-per-group)</span>
+                    <span class="font-mono text-mono-sm tabular-nums text-light-on-surface">81%</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-2 rounded-full bg-light-primary" style="width: 81%;"></div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <div class="flex justify-between font-body text-body-sm">
+                    <span class="text-light-on-surface">Regional Coverage (Sabah &amp; Sarawak)</span>
+                    <span class="font-mono text-mono-sm tabular-nums text-high">58%</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-2 rounded-full bg-high" style="width: 58%;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Sabah/Sarawak Callout (PRD §18 R-11) -->
+              <div class="rounded-sm bg-high-container/70 border border-high/30 px-3.5 py-2.5 flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-on-high-container text-title-md shrink-0" aria-hidden="true">warning</span>
+                <p class="font-body text-body-sm text-on-high-container text-pretty">
+                  Sabah &amp; Sarawak applicants represent 5.4% (n = 640) of this slice. Consider enabling <span class="font-mono text-mono-sm">state</span> stratification to prevent Peninsula-centric bias.
+                </p>
+              </div>
+            </article>
+
+            <!-- Reproducibility & Seed Manifest -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-sm flex flex-col gap-4">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Reproducibility Manifest</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Immutable after run creation (NFR-07)</p>
+                </div>
+                <span class="material-symbols-outlined text-light-secondary text-title-lg shrink-0" aria-hidden="true">fingerprint</span>
+              </header>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="flex flex-col gap-1">
+                  <label for="seed-input" class="font-label text-label-sm text-light-on-surface-variant">PRNG Seed (mulberry32)</label>
+                  <input id="seed-input" type="text" value="20261205" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest/90 font-mono text-mono-md tabular-nums text-light-on-surface px-3 py-2">
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Achieved Sample N</span>
+                  <div class="rounded-DEFAULT border border-light-outline-variant/60 bg-light-surface-container-low/80 font-mono text-mono-md tabular-nums text-light-on-surface px-3 py-2">
+                    11,864 rows
+                  </div>
+                </div>
+              </div>
+
+              <div class="rounded-sm bg-light-surface-container-low/80 border border-light-outline-variant/50 px-3 py-2.5 flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant">Config Hash</span>
+                <span class="font-mono text-mono-sm text-light-on-surface">sha256:9f2c…48a1</span>
+              </div>
+
+              <footer class="flex items-center justify-between gap-3 pt-2 border-t border-light-outline-variant/40">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Sample ID: <span class="font-mono text-mono-sm">smp_ccris_a1</span></span>
+                <button type="button" class="px-3.5 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+                  <span data-design-text-token="label-lg">Generate Preview</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </section>
+
+        <!-- Step 3: Strata & Small-Cell Suppression Preview Table -->
+        <section aria-label="Sample preview table" class="flex flex-col gap-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface">3. Intersectional Strata Preview</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                Per-group counts, population share, achieved power, and k-floor suppression markers (FR-SAMP-005).
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">12 strata total · 1 suppressed</span>
+          </div>
+
+          <!-- COMPONENT: table-standard -->
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 shadow-sm">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant/60 bg-light-surface-container-low/60">
+                  <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                    <span class="text-label-lg" data-design-text-token="label-lg">Stratum Key</span>
+                  </th>
+                  <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                    <span class="text-label-lg" data-design-text-token="label-lg">Sampled n</span>
+                  </th>
+                  <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                    <span class="text-label-lg" data-design-text-token="label-lg">Share (%)</span>
+                  </th>
+                  <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                    <span class="text-label-lg" data-design-text-token="label-lg">Achieved Power</span>
+                  </th>
+                  <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                    <span class="text-label-lg" data-design-text-token="label-lg">Status</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant/40">
+                <tr class="hover:bg-light-surface-container-low/50 transition-colors duration-state-change">
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface">
+                    <span class="text-mono-md" data-design-text-token="mono-md">gender:F | ethnicity:Chinese</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">1,624</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">13.7%</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">0.84</span>
+                  </td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-pass-container text-on-pass-container font-label">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                      <span class="text-label-sm" data-design-text-token="label-sm">Adequate</span>
+                    </span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low/50 transition-colors duration-state-change">
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface">
+                    <span class="text-mono-md" data-design-text-token="mono-md">gender:M | ethnicity:Malay</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">3,840</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">32.4%</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">0.97</span>
+                  </td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-pass-container text-on-pass-container font-label">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                      <span class="text-label-sm" data-design-text-token="label-sm">Adequate</span>
+                    </span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low/50 transition-colors duration-state-change">
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface">
+                    <span class="text-mono-md" data-design-text-token="mono-md">gender:F | ethnicity:Indian</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">1,602</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">13.5%</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">0.83</span>
+                  </td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-pass-container text-on-pass-container font-label">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                      <span class="text-label-sm" data-design-text-token="label-sm">Adequate</span>
+                    </span>
+                  </td>
+                </tr>
+
+                <!-- Suppressed Small Cell (n < 30) -->
+                <tr class="hatched-suppressed">
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface-variant">
+                    <span class="text-mono-md" data-design-text-token="mono-md">gender:F | ethnicity:Indian | age_band:55-64</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">18</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">0.2%</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-light-on-surface-variant tabular-nums">
+                    <span class="text-mono-md" data-design-text-token="mono-md">0.11</span>
+                  </td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-low-container text-on-low-container font-label">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility_off</span>
+                      <span class="text-label-sm" data-design-text-token="label-sm">Suppressed (n &lt; 30)</span>
+                    </span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const kSlider = document.getElementById('k-floor');
+      const kVal = document.getElementById('k-floor-val');
+      const alphaEl = document.getElementById('input-alpha');
+      const powerEl = document.getElementById('input-power');
+      const baseRateEl = document.getElementById('input-baserate');
+      const formulaText = document.getElementById('power-formula-text');
+      const resultN = document.getElementById('power-result-n');
+
+      const zAlphaMap = { '0.01': 2.5758, '0.05': 1.96, '0.10': 1.6449 };
+      const zBetaMap = { '0.80': 0.8416, '0.85': 1.0364, '0.90': 1.2816 };
+
+      kSlider.addEventListener('input', () => {
+        kVal.textContent = 'n ≥ ' + kSlider.value;
+      });
+
+      function recalcPower() {
+        const za = zAlphaMap[alphaEl.value] || 1.96;
+        const zb = zBetaMap[powerEl.value] || 0.8416;
+        const p1 = Math.min(0.5, Math.max(0.02, parseFloat(baseRateEl.value) || 0.10));
+        const p2 = p1 * 0.80;
+        const pBar = (p1 + p2) / 2;
+        const num = Math.pow(
+          za * Math.sqrt(2 * pBar * (1 - pBar)) + zb * Math.sqrt(p1 * (1 - p1) + p2 * (1 - p2)),
+          2
+        );
+        const den = Math.pow(p1 - p2, 2);
+        const n = Math.ceil(num / den);
+        resultN.textContent = n.toLocaleString('en-MY');
+        formulaText.textContent =
+          `p₁ = ${p1.toFixed(2)}, p₂ = ${p2.toFixed(3)}, p̄ = ${pBar.toFixed(3)} → n = [${za.toFixed(2)}·√(2·${pBar.toFixed(3)}·${(1 - pBar).toFixed(3)}) + ${zb.toFixed(3)}·√(${(p1 * (1 - p1)).toFixed(4)} + ${(p2 * (1 - p2)).toFixed(4)})]² / ${(p1 - p2).toFixed(3)}²`;
+      }
+
+      alphaEl.addEventListener('change', recalcPower);
+      powerEl.addEventListener('change', recalcPower);
+      baseRateEl.addEventListener('input', recalcPower);
+      recalcPower();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,711 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Governance Dashboard — SamaGuard AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87f7e8fc19f80493===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'critical': '#93000A',
+        'on-critical': '#FFFFFF',
+        'critical-container': '#FFDAD6',
+        'on-critical-container': '#690005',
+        'high': '#9A3412',
+        'on-high': '#FFFFFF',
+        'high-container': '#FFEDD5',
+        'on-high-container': '#7C2D12',
+        'medium': '#1E40AF',
+        'on-medium': '#FFFFFF',
+        'medium-container': '#DBEAFE',
+        'on-medium-container': '#1E3A8A',
+        'low': '#475569',
+        'on-low': '#FFFFFF',
+        'low-container': '#E2E8F0',
+        'on-low-container': '#1E293B',
+        'pass': '#065F46',
+        'on-pass': '#FFFFFF',
+        'pass-container': '#D1FAE5',
+        'on-pass-container': '#064E3B',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#46617C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C4E0FF',
+        'light-on-secondary-container': '#15324B',
+        'light-tertiary': '#003631',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004F48',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F3F4F5',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F9F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#87BBCE',
+        'dark-secondary': '#AEC9E8',
+        'dark-on-secondary': '#15324B',
+        'dark-secondary-container': '#2E4963',
+        'dark-on-secondary-container': '#9CB8D6',
+        'dark-tertiary': '#6BD8CB',
+        'dark-on-tertiary': '#003732',
+        'dark-tertiary-container': '#004F48',
+        'dark-on-tertiary-container': '#56C5B8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#306576',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    .glass-canvas {
+      background-color: #F3F4F5;
+      background-image:
+        radial-gradient(at 12% 10%, rgba(15, 76, 92, 0.08) 0px, transparent 48%),
+        radial-gradient(at 88% 18%, rgba(70, 97, 124, 0.09) 0px, transparent 45%),
+        radial-gradient(at 52% 88%, rgba(0, 79, 72, 0.06) 0px, transparent 52%);
+    }
+    .hatched-suppressed {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(64, 72, 75, 0.07),
+        rgba(64, 72, 75, 0.07) 4px,
+        transparent 4px,
+        transparent 8px
+      );
+    }
+  </style>
+</head>
+<body class="glass-canvas text-light-on-background font-body antialiased selection:bg-light-primary/15">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Persistent Frosted Glass Sidebar -->
+    <aside class="w-full lg:w-64 lg:shrink-0 bg-light-surface-container-lowest/75 backdrop-blur-xl border-b lg:border-b-0 lg:border-r border-light-outline-variant/60 flex flex-col justify-between">
+      <div class="p-6 flex flex-col gap-6">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">balance</span>
+          </div>
+          <div>
+            <p class="font-headline text-title-lg text-light-on-surface leading-tight">SamaGuard AI</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Fairness Assurance</p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary navigation" class="flex flex-col gap-1">
+          <a href="#overview" aria-current="page" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary shadow-sm">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+              <span class="font-label text-label-lg">Overview</span>
+            </span>
+          </a>
+          <a href="#add-data" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">dataset</span>
+              <span class="font-label text-label-lg">1. Add Data</span>
+            </span>
+          </a>
+          <a href="#pick-sample" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">science</span>
+              <span class="font-label text-label-lg">2. Pick Sample</span>
+            </span>
+          </a>
+          <a href="#check-bias" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">analytics</span>
+              <span class="font-label text-label-lg">3. Check Bias</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-light-primary text-light-on-primary font-mono tabular-nums">
+              <span class="text-label-sm" data-design-text-token="label-sm">4</span>
+            </span>
+          </a>
+          <a href="#make-graph" class="flex items-center justify-between px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+              <span class="font-label text-label-lg">4. Make Graph</span>
+            </span>
+          </a>
+        </nav>
+
+        <!-- Privacy & Rules -->
+        <div class="pt-4 border-t border-light-outline-variant/50 flex flex-col gap-1">
+          <a href="#privacy-rules" class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+            <span class="font-label text-label-lg">Privacy &amp; Rules</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Active Persona Footer -->
+      <div class="p-4 m-4 rounded-md bg-light-surface-container-low/70 border border-light-outline-variant/50 flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-lg shrink-0">
+          HR
+        </div>
+        <div class="min-w-0">
+          <p class="font-label text-label-lg text-light-on-surface truncate">Hafiz Rahman</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant truncate">Stats Reviewer</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Sticky Frosted Top Bar -->
+      <header class="sticky top-0 z-20 min-h-16 px-4 sm:px-6 lg:px-8 py-2 bg-light-surface-container-lowest/80 backdrop-blur-xl border-b border-light-outline-variant/60 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-secondary-container/80 text-light-on-secondary-container font-label text-label-sm shrink-0">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">account_balance</span>
+            <span>Simedar Bank</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+            <span>Practice Mode</span>
+          </span>
+        </div>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <span class="hidden sm:inline-block font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+            11 Dec 2026 · 10:51 MYT
+          </span>
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications (3 unread)" class="relative inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="3 unread notifications" class="absolute top-2 right-2 inline-block w-2.5 h-2.5 rounded-full bg-light-tertiary"></span>
+          </button>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-DEFAULT bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">New Check</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-6 lg:p-8 max-w-[1440px] w-full mx-auto flex flex-col gap-6">
+
+        <!-- Page Heading & Simple Learning Notice -->
+        <section class="flex flex-col gap-4">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <h1 class="font-headline text-display-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+                Fairness &amp; Stats Overview
+              </h1>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty mt-1">
+                See if data and AI models treat every group fairly, in 4 simple steps.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 shrink-0">
+              <a href="#add-data" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-DEFAULT bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant text-light-on-surface shadow-sm hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Add Data</span>
+              </a>
+              <a href="#make-graph" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-DEFAULT bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Make Graph</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Compliance Candour & Synthetic Data Notice -->
+          <div class="rounded-md bg-light-surface-container-lowest/70 backdrop-blur-md border border-light-outline-variant/60 px-4 py-3 flex items-start sm:items-center gap-3">
+            <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">policy</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              These fairness rules (<span class="font-mono text-mono-sm text-light-on-surface">tp_bnm_default_v1</span>) follow <strong>MOSTI AIGE</strong> &amp; <strong>BNM FEAT</strong> guidelines (not legal advice). All numbers here are sample practice data—not real people.
+            </p>
+          </div>
+        </section>
+
+        <!-- 4 KPI Posture Cards -->
+        <section aria-label="Key posture metrics" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 items-stretch">
+          <!-- KPI 1: Open Critical Findings -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-5 shadow-sm flex flex-col justify-between gap-3">
+            <header class="flex items-start justify-between gap-2">
+              <div class="min-w-0">
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Big Gaps Found</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Fix within 3 days</p>
+              </div>
+              <!-- COMPONENT: badge-error -->
+              <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-critical-container text-on-critical-container font-label shrink-0">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">error</span>
+                <span class="text-label-sm" data-design-text-token="label-sm">Critical</span>
+              </span>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums shrink-0" data-design-text-token="headline-lg">2</p>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Ratio &lt; 0.80</span>
+            </div>
+          </article>
+
+          <!-- KPI 2: Runs This Month -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-5 shadow-sm flex flex-col justify-between gap-3">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Stats Checks</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Saved so you can replay</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">verified</span>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums shrink-0" data-design-text-token="headline-lg">6</p>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">n = 11,864 rows</span>
+            </div>
+          </article>
+
+          <!-- KPI 3: AI Budget Remaining -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-5 shadow-sm flex flex-col justify-between gap-3">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">AI Helper Left</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Explains stats simply</p>
+              </div>
+              <span class="material-symbols-outlined text-light-tertiary text-title-lg shrink-0" aria-hidden="true">auto_awesome</span>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums shrink-0" data-design-text-token="headline-lg">RM 1,357</p>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">of RM 1,500</span>
+            </div>
+          </article>
+
+          <!-- KPI 4: Suppressed Small Cells -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-5 shadow-sm flex flex-col justify-between gap-3">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Hidden Groups</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Too few people (n &lt; 30)</p>
+              </div>
+              <span class="material-symbols-outlined text-light-secondary text-title-lg shrink-0" aria-hidden="true">visibility_off</span>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums shrink-0" data-design-text-token="headline-lg">6</p>
+              <span class="px-2 py-0.5 rounded-sm hatched-suppressed border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Privacy safe</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Main 12-Column Split: Attention Needed Queue (8 cols) + Gemini Explainability & Verification (4 cols) -->
+        <section class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+
+          <!-- Attention Needed Findings Queue -->
+          <div class="xl:col-span-8 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-4">
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface">Attention Needed</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">
+                  Findings requiring reviewer triage, SoD-guarded approval, or verification re-run.
+                </p>
+              </div>
+              <a href="#findings" class="font-label text-label-lg text-light-primary hover:underline shrink-0">View all 12</a>
+            </div>
+
+            <!-- COMPONENT: table-interactive -->
+            <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="w-full overflow-x-auto rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 shadow-sm">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-light-outline-variant/60 bg-light-surface-container-low/60">
+                    <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                      <span class="text-label-lg" data-design-text-token="label-lg">Finding</span>
+                    </th>
+                    <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                      <span class="text-label-lg" data-design-text-token="label-lg">Metric &amp; CI</span>
+                    </th>
+                    <th scope="col" aria-sort="ascending" class="px-4 py-3 font-label text-light-on-surface">
+                      <span class="text-label-lg" data-design-text-token="label-lg">Severity</span>
+                    </th>
+                    <th scope="col" class="px-4 py-3 font-label text-light-on-surface-variant">
+                      <span class="text-label-lg" data-design-text-token="label-lg">Status</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant/40">
+                  <!-- Row 1: fnd_0001 -->
+                  <tr class="hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+                    <td class="px-4 py-3.5">
+                      <div class="flex flex-col">
+                        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">fnd_0001 · Alt-Credit</span>
+                        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Indian vs Chinese (ethnicity)</span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5 font-mono tabular-nums">
+                      <div class="flex flex-col">
+                        <span class="text-mono-md text-light-on-surface" data-design-text-token="mono-md">DI 0.71 [0.67, 0.76]</span>
+                        <span class="text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">n = 8,420 · Bound &lt; 0.80</span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-critical-container text-on-critical-container font-label">
+                        <span class="material-symbols-outlined text-body-md" aria-hidden="true">error</span>
+                        <span class="text-label-sm" data-design-text-token="label-sm">Critical</span>
+                      </span>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Remediating</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Wei Ming · SoD-1</span>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Row 2: fnd_0005 -->
+                  <tr class="hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+                    <td class="px-4 py-3.5">
+                      <div class="flex flex-col">
+                        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">fnd_0005 · Hiring</span>
+                        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Female × non-Malay (M8)</span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5 font-mono tabular-nums">
+                      <div class="flex flex-col">
+                        <span class="text-mono-md text-light-on-surface" data-design-text-token="mono-md">DI 0.66 [0.59, 0.73]</span>
+                        <span class="text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">n = 1,410 · Bound &lt; 0.70</span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-critical-container text-on-critical-container font-label">
+                        <span class="material-symbols-outlined text-body-md" aria-hidden="true">error</span>
+                        <span class="text-label-sm" data-design-text-token="label-sm">Critical</span>
+                      </span>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">New</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">SLA: 2d 14h left</span>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Row 3: fnd_0003 -->
+                  <tr class="hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+                    <td class="px-4 py-3.5">
+                      <div class="flex flex-col">
+                        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">fnd_0003 · Alt-Credit</span>
+                        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Female Equalised Odds (M4)</span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5 font-mono tabular-nums">
+                      <div class="flex flex-col">
+                        <span class="text-mono-md text-light-on-surface" data-design-text-token="mono-md">EOD 0.13 [0.09, 0.17]</span>
+                        <span class="text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">n = 5,210 · Bound &gt; 0.10</span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <!-- COMPONENT: badge-warning -->
+                      <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-high-container text-on-high-container font-label">
+                        <span class="material-symbols-outlined text-body-md" aria-hidden="true">warning</span>
+                        <span class="text-label-sm" data-design-text-token="label-sm">High</span>
+                      </span>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Pending sign-off</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ready for Hafiz</span>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Row 4: fnd_0002 -->
+                  <tr class="hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+                    <td class="px-4 py-3.5">
+                      <div class="flex flex-col">
+                        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">fnd_0002 · Alt-Credit</span>
+                        <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Proxy Risk: postcode (M9)</span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5 font-mono tabular-nums">
+                      <div class="flex flex-col">
+                        <span class="text-mono-md text-light-on-surface" data-design-text-token="mono-md">AUC 0.74 [0.71, 0.77]</span>
+                        <span class="text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">n = 11,864 · Bound ≥ 0.70</span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-high-container text-on-high-container font-label">
+                        <span class="material-symbols-outlined text-body-md" aria-hidden="true">warning</span>
+                        <span class="text-label-sm" data-design-text-token="label-sm">High</span>
+                      </span>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Triaged</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Proxy review queued</span>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Gemini Explainability Narrative Preview (EN / BM Toggle) -->
+          <div class="xl:col-span-4 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-headline-md text-light-on-surface">Gemini Explainer</h2>
+              <div class="inline-flex rounded-DEFAULT bg-light-surface-container-low/90 border border-light-outline-variant/60 p-0.5" role="group" aria-label="Narrative language">
+                <button id="btn-lang-en" type="button" class="px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">EN</button>
+                <button id="btn-lang-bm" type="button" class="px-2.5 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change">BM</button>
+              </div>
+            </div>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-5 shadow-sm flex flex-col gap-4">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">fnd_0001 · gemini-2.5-flash</span>
+                  <h3 id="narrative-headline" class="font-title text-title-md text-light-on-surface mt-0.5 text-balance" data-design-text-token="title-md">
+                    Lower approval rate measured for Indian credit applicants
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-tertiary text-title-lg shrink-0" aria-hidden="true">auto_awesome</span>
+              </header>
+
+              <p id="narrative-body" class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                In run_2026Q3_014 (n = 8,420 Indian vs n = 61,160 Chinese), the AltScore v2.3.1 model produced a Disparate Impact ratio of 0.71 (95% CI [0.67, 0.76]), below the 0.80 policy threshold. Postcode shows a proxy correlation (AUC 0.74). This describes measured system outputs under MOSTI AIGE Fairness &amp; Inclusiveness principles.
+              </p>
+
+              <div class="rounded-sm bg-light-surface-container-low/80 border border-light-outline-variant/50 px-3 py-2 flex items-center justify-between gap-2">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">Numeral fidelity: 100%</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Not legal advice</span>
+              </div>
+
+              <footer class="flex items-center justify-between gap-2 pt-2 border-t border-light-outline-variant/40">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant truncate">run_2026Q4_008: DI 0.83</span>
+                <button type="button" class="px-3 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+                  <span data-design-text-token="label-lg">Compare</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </section>
+
+        <!-- 4 Seeded Demo Projects Posture Grid -->
+        <section aria-label="Project posture" class="flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-4">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Project Posture (Simedar Bank Berhad)</h2>
+            <span class="font-body text-body-sm text-light-on-surface-variant">4 active projects · DPIA gates enforced</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
+            <!-- Project 1: Banking -->
+            <a href="#proj_ccris_alt" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-5 shadow-sm hover:bg-light-surface-container-lowest hover:border-light-primary/40 transition-colors duration-state-change flex flex-col justify-between gap-4">
+              <header class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">BANKING · HIGH RISK</span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-critical-container text-on-critical-container font-label text-label-sm shrink-0">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">error</span>
+                    <span>1 Critical</span>
+                  </span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Alt-Credit Scoring — SME &amp; B40 Inclusion</h3>
+              </header>
+              <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant/40 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                <span>AltScore v2.3.1</span>
+                <span>240,000 rows · DI 0.71</span>
+              </div>
+            </a>
+
+            <!-- Project 2: HR -->
+            <a href="#proj_hire_rank" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-5 shadow-sm hover:bg-light-surface-container-lowest hover:border-light-primary/40 transition-colors duration-state-change flex flex-col justify-between gap-4">
+              <header class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">HR · HIGH RISK</span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-high-container text-on-high-container font-label text-label-sm shrink-0">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">warning</span>
+                    <span>Waived +90d</span>
+                  </span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Candidate Ranking — Graduate Hiring</h3>
+              </header>
+              <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant/40 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                <span>HireRank v1.4.0</span>
+                <span>18,500 rows · EOD -0.17</span>
+              </div>
+            </a>
+
+            <!-- Project 3: Health -->
+            <a href="#proj_triage_kl" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-5 shadow-sm hover:bg-light-surface-container-lowest hover:border-light-primary/40 transition-colors duration-state-change flex flex-col justify-between gap-4">
+              <header class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">HEALTH · HIGH RISK</span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-medium-container text-on-medium-container font-label text-label-sm shrink-0">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">info</span>
+                    <span>PSI 0.29</span>
+                  </span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">ED Triage Prioritisation (Klang Valley)</h3>
+              </header>
+              <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant/40 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                <span>TriageX v0.9.2</span>
+                <span>n=22 cell suppressed</span>
+              </div>
+            </a>
+
+            <!-- Project 4: Public -->
+            <a href="#proj_public_aid" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 p-5 shadow-sm hover:bg-light-surface-container-lowest hover:border-light-primary/40 transition-colors duration-state-change flex flex-col justify-between gap-4">
+              <header class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PUBLIC · MEDIUM</span>
+                  <!-- COMPONENT: badge-success -->
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-pass-container text-on-pass-container font-label text-label-sm shrink-0">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-sm">Passing</span>
+                  </span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bantuan Rakyat Eligibility Screening</h3>
+              </header>
+              <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant/40 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                <span>AidQualify v3.0.0</span>
+                <span>410,000 rows · All pass</span>
+              </div>
+            </a>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const btnEn = document.getElementById('btn-lang-en');
+      const btnBm = document.getElementById('btn-lang-bm');
+      const headline = document.getElementById('narrative-headline');
+      const body = document.getElementById('narrative-body');
+
+      const copy = {
+        en: {
+          headline: 'Lower approval rate measured for Indian credit applicants',
+          body: 'In run_2026Q3_014 (n = 8,420 Indian vs n = 61,160 Chinese), the AltScore v2.3.1 model produced a Disparate Impact ratio of 0.71 (95% CI [0.67, 0.76]), below the 0.80 policy threshold. Postcode shows a proxy correlation (AUC 0.74). This describes measured system outputs under MOSTI AIGE Fairness & Inclusiveness principles.'
+        },
+        bm: {
+          headline: 'Kadar kelulusan lebih rendah diukur bagi pemohon kredit India',
+          body: 'Dalam run_2026Q3_014 (n = 8,420 India berbanding n = 61,160 Cina), model AltScore v2.3.1 mencatatkan nisbah Kesan Berbeza (DI) 0.71 (95% CI [0.67, 0.76]), di bawah ambang dasar 0.80. Poskod menunjukkan korelasi proksi (AUC 0.74). Ini menerangkan output sistem di bawah prinsip Keadilan & Keterangkuman AIGE MOSTI.'
+        }
+      };
+
+      function setLang(lang) {
+        headline.textContent = copy[lang].headline;
+        body.textContent = copy[lang].body;
+        if (lang === 'en') {
+          btnEn.className = 'px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change';
+          btnBm.className = 'px-2.5 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change';
+        } else {
+          btnBm.className = 'px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change';
+          btnEn.className = 'px-2.5 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change';
+        }
+      }
+
+      btnEn.addEventListener('click', () => setLang('en'));
+      btnBm.addEventListener('click', () => setLang('bm'));
+    })();
+  </script>
+
+
+</body></html>
